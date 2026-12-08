@@ -277,8 +277,10 @@ def test_qbinomial_harmonic_shift_povm_all_ranks(d: int):
             for b in range(d):
                 eta = np.zeros(d * r, dtype=complex)
                 for j in range(r):
-                    eta[((j + a) % d) * r + j] = (np.conj(poly[j]) / mags[j]) * (w ** (-b * j)) / math.sqrt(d)
+                    eta[((j + a) % d) * r + j] = (np.conj(poly[j]) / mags[j]) * (w ** (b * j)) / math.sqrt(d)
                 povm_sum += np.outer(eta, eta.conj())
+                for t in range(r - 1):
+                    assert abs(np.vdot(eta, states[(a, (b + t) % d)])) < 1e-11
                 zeros = sum(1 for st in states.values() if abs(np.vdot(eta, st)) < 1e-11)
                 assert zeros == k_target
         assert np.allclose(povm_sum, np.eye(d * r), atol=1e-12)
