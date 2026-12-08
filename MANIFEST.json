@@ -1,0 +1,143 @@
+{
+  "ALL_VERIFIED": true,
+  "CERT_SHA256": "6c6154b8f73e6d0fdff6fafb5fd202a31c930f03a458d9c3ea2918cfa073a15e",
+  "checks_passed": 16,
+  "checks_total": 16,
+  "file_sha256": {
+    "lean/EtfMagicUncertaintyAntidistinguishability.lean": "adb60ea5da6c87a95346635d4ce3eb495f38822ac204158fe98ed253dad6fe11",
+    "verify_etf_magic_uncertainty.py": "6d9dd6b4a23d6c3f3caf64c03f90b84031b6be7c607a3e33b62a6a9f5cf250f7"
+  },
+  "results": {
+    "C01_ast_zero_float_audit": {
+      "bad_nodes": 0,
+      "pass": true
+    },
+    "C02_samuelson_etf_variance_and_hyperbola": {
+      "etfs_verified": 14,
+      "pass": true
+    },
+    "C03_welch_hyperbolic_cascades": {
+      "exact_steps": 10,
+      "pass": true,
+      "towers": 3
+    },
+    "C04_etf28_7_exact_16_antidistinguishability": {
+      "dim": 7,
+      "k_exact": 16,
+      "lines": 28,
+      "pass": true,
+      "povm_effects": 35
+    },
+    "C05_etf16_6_self_dual_exact_10_antidistinguishability": {
+      "dim": 6,
+      "k_exact": 10,
+      "lines": 16,
+      "pass": true,
+      "self_dual_angle_sq": "1/9"
+    },
+    "C06_etf10_5_exact_6_antidistinguishability": {
+      "dim": 5,
+      "k_exact": 6,
+      "lines": 10,
+      "pass": true,
+      "povm_effects": 15,
+      "samuelson_bound": "32/5"
+    },
+    "C07_hoggar_sic_exact_24_antidistinguishability": {
+      "dim": 8,
+      "k_exact": 24,
+      "pass": true,
+      "povm_basis": "H^tensor3_orthonormal_basis_8_outcomes",
+      "states": 64
+    },
+    "C08_hesse_mub_bidirectional_duality_exact_Q_omega": {
+      "hesse_excludes_mubs": 4,
+      "hesse_states": 9,
+      "mub_excludes_hesse": 3,
+      "mub_states": 12,
+      "pass": true
+    },
+    "C09_mub_ceiling_and_error_floor": {
+      "parameter_triples_checked": 350,
+      "pass": true
+    },
+    "C10_magic_anti_resource_and_stabilizer_rigidity": {
+      "dims": {
+        "d=2": "k_sic=1, k_stab=2, Delta_M2_req=1/2",
+        "d=3": "k_sic=3, k_stab=6, Delta_M2_req=1",
+        "d=4": "k_sic=6, k_stab=12, Delta_M2_req=3/2",
+        "d=5": "k_sic=10, k_stab=20, Delta_M2_req=2",
+        "d=6": "k_sic=15, k_stab=30, Delta_M2_req=5/2",
+        "d=7": "k_sic=21, k_stab=42, Delta_M2_req=3",
+        "d=8": "k_sic=28, k_stab=56, Delta_M2_req=7/2"
+      },
+      "pass": true
+    },
+    "C11_bhatia_davis_coset_saturation": {
+      "dims_verified": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "pass": true
+    },
+    "C12_odd_dimension_integrality_gap_family": {
+      "odd_dims_checked": 18,
+      "pass": true
+    },
+    "C13_p5_exact_staircase_and_affine_reduction": {
+      "pass": true,
+      "staircase": {
+        "r=1": {
+          "gap": 0,
+          "k_max": 20,
+          "min_entropy_floor": 20
+        },
+        "r=2": {
+          "gap": 1,
+          "k_max": 21,
+          "min_entropy_floor": 22
+        },
+        "r=3": {
+          "gap": 1,
+          "k_max": 22,
+          "min_entropy_floor": 23
+        },
+        "r=4": {
+          "gap": 0,
+          "k_max": 23,
+          "min_entropy_floor": 23
+        },
+        "r=5": {
+          "gap": 0,
+          "k_max": 24,
+          "min_entropy_floor": 24
+        }
+      }
+    },
+    "C14_exact_qbinomial_d4_r3_schmidt_probe": {
+      "pass": true,
+      "schmidt_weights_d4_r3": [
+        "1/4",
+        "1/2",
+        "1/4"
+      ]
+    },
+    "C15_yu_wang_legendre_sic_exact_Q": {
+      "allowed_primes_verified": [
+        3,
+        7,
+        19
+      ],
+      "blocked_1mod4_primes": 21,
+      "pass": true
+    },
+    "C16_lean_source_audit": {
+      "pass": true,
+      "print_axioms": 31,
+      "sorry_count": 0,
+      "theorems": 31
+    }
+  }
+}
