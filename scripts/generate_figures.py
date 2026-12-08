@@ -46,9 +46,9 @@ def fig1_welch_hyperbolic_cascade_and_error_floor() -> None:
     ax1.plot(d3, d3 * 8.0 / (9.0 - d3), color="#0d4f8b", lw=2.3, label=r"$\alpha = 1/3$ ($E_7$/Clebsch/Hoggar)")
     ax1.scatter([5, 6, 7, 8], [10, 16, 28, 64], color="#0d4f8b", s=60, edgecolor="black", linewidth=0.8, zorder=5)
 
-    d5 = np.linspace(1.0, 24.08, 350)
+    d5 = np.linspace(1.0, 23.6, 350)
     ax1.plot(d5, d5 * 24.0 / (25.0 - d5), color="#8b1e3f", lw=2.2, label=r"$\alpha = 1/5$ (Conway–HS tower)")
-    ax1.scatter([19, 20, 21, 22, 23, 24], [76, 96, 126, 176, 276, 576], color="#8b1e3f", s=52, edgecolor="black", linewidth=0.8, zorder=5)
+    ax1.scatter([21, 22, 23], [126, 176, 276], color="#8b1e3f", s=56, edgecolor="black", linewidth=0.8, zorder=5)
 
     # Full-spark baseline d - 1
     d_fs = np.linspace(2.0, 24.5, 120)
@@ -61,15 +61,15 @@ def fig1_welch_hyperbolic_cascade_and_error_floor() -> None:
         fontsize=8.3, color="#126e52", weight="bold",
     )
     ax1.annotate(
-        r"Self-dual $(16,6)$" + "\n" + r"$\leftarrow (28,7) \leftarrow \mathrm{Hoggar}(64,8)$",
-        xy=(7.0, 28.0), xytext=(8.8, 120.0),
+        r"$\mathrm{Hoggar}(64,8)\!\to\!(28,7)\!\to\!(16,6)$" + "\n" + r"(self-dual $k=10$)",
+        xy=(7.0, 28.0), xytext=(8.6, 105.0),
         arrowprops=dict(arrowstyle="->", color="#0d4f8b", lw=1.1),
-        fontsize=8.3, color="#0d4f8b", weight="bold",
+        fontsize=8.2, color="#0d4f8b", weight="bold",
         bbox=dict(boxstyle="round,pad=0.22", fc="white", ec="#0d4f8b", alpha=0.92),
     )
     ax1.annotate(
         r"$(276,23)\!\to\!(176,22)\!\to\!(126,21)$",
-        xy=(22.0, 176.0), xytext=(11.0, 410.0),
+        xy=(22.0, 176.0), xytext=(10.2, 420.0),
         arrowprops=dict(arrowstyle="->", color="#8b1e3f", lw=1.1),
         fontsize=8.3, color="#8b1e3f", weight="bold",
     )
